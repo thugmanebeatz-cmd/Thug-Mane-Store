@@ -347,12 +347,22 @@ a {
     margin-top: 35px;
 }
 
-.social-links span {
+.social-links a {
+    display: inline-block;
     border: 1px solid var(--border);
     padding: 14px 25px;
     font-size: 11px;
     letter-spacing: 1px;
     color: #aaa;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #fff;
+    border-color: var(--accent);
+    background: rgba(198, 40, 40, 0.10);
+    transform: translateY(-3px);
+}
 }
 
 .social-note {
@@ -531,11 +541,10 @@ footer p {
         gap: 10px;
     }
 
-    .social-links span {
-        padding: 12px 17px;
-        font-size: 10px;
-    }
-
+   .social-links a {
+    padding: 12px 17px;
+    font-size: 10px;
+}
     footer {
         flex-direction: column;
         text-align: center;
