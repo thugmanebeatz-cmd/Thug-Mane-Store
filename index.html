@@ -1,459 +1,264 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta
-        name="description"
-        content="Thug Mane Beat Store — Premium Trap, Drill and Afro beats."
-    >
+    <meta name="description" content="Discover the productions and musical universe of Thug Mane, music producer and beatmaker.">
 
-    <title>Thug Mane | Beat Store</title>
+    <title>THUG MANE | Music Producer</title>
 
     <link rel="stylesheet" href="style.css">
-
 </head>
-
 
 <body>
 
-    <!-- ================= HEADER ================= -->
+    <!-- HEADER -->
 
-    <header>
+    <header class="header">
 
-        <div class="logo">
-            THUG MANE ON DA TRACK
-        </div>
+        <a href="#home" class="logo">THUG MANE.</a>
 
         <nav>
-
-            <a href="#home">
-                Accueil
-            </a>
-
-            <a href="#beats">
-                Beats
-            </a>
-
-            <a href="#about">
-                À propos
-            </a>
-
-            <a href="#cart">
-                Panier
-                <span id="cart-count">0</span>
-            </a>
-
+            <a href="#home">HOME</a>
+            <a href="#productions">PRODUCTIONS</a>
+            <a href="#releases">RELEASES</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
         </nav>
 
     </header>
 
 
-    <!-- ================= HERO ================= -->
-
     <main>
+
+        <!-- HERO -->
 
         <section id="home" class="hero">
 
-            <p class="hero-small">
-                THUG MANE BEAT STORE
-            </p>
+            <div class="hero-content">
 
-            <h1>
-                FIND YOUR SOUND
-            </h1>
+                <p class="eyebrow">
+                    INDEPENDENT MUSIC PRODUCER
+                </p>
 
-            <p class="hero-description">
-                Premium beats produced by Thug Mane.
-            </p>
+                <h1>
+                    SOUND IS<br>
+                    AN IDENTITY.
+                </h1>
 
-            <a
-                href="#beats"
-                class="main-button"
-            >
-                EXPLORE BEATS
-            </a>
+                <p class="hero-description">
+                    Crafting sounds. Building identities.
+                    Creating music beyond boundaries.
+                </p>
+
+                <a href="#productions" class="main-button">
+                    DISCOVER MY SOUND
+                </a>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>TRAP / DRILL / AFROBEAT</span>
+                <span>ABIDJAN, CÔTE D'IVOIRE</span>
+            </div>
 
         </section>
 
 
-        <!-- ================= BEATS ================= -->
+        <!-- PRODUCTIONS -->
 
-        <section id="beats">
+        <section id="productions" class="section">
 
-            <div class="section-title">
+            <div class="section-heading">
+
+                <p class="eyebrow">SELECTED WORKS</p>
+
+                <h2>PRODUCTIONS.</h2>
 
                 <p>
-                    THE CATALOG
+                    A selection of sounds from my universe.
                 </p>
-
-                <h2>
-                    FEATURED BEATS
-                </h2>
 
             </div>
 
 
-            <!-- ================= BANDIT ================= -->
+            <!-- BANDIT -->
 
-            <article class="beat-card">
+            <article class="production-card">
 
-                <div class="beat-info">
-
-                    <span class="beat-tag">
-                        DRILL
-                    </span>
-
-                    <h3>
-                        BANDIT
-                    </h3>
-
-                    <p>
-                        Drill • 140 BPM • F# Minor
-                    </p>
-
+                <div class="production-artwork">
+                    <span>TM / 001</span>
+                    <h3>BANDIT</h3>
                 </div>
 
+                <div class="production-details">
 
-                <!-- AUDIO PREVIEW -->
+                    <div>
+                        <p class="eyebrow">INSTRUMENTAL</p>
+                        <h3>BANDIT</h3>
+                        <p>Trap · 140 BPM · F# Minor</p>
+                    </div>
 
-                <div class="audio-player">
+                    <div class="preview">
 
-                    <p>
-                        PREVIEW
-                    </p>
+                        <p class="eyebrow">LISTEN TO THE PREVIEW</p>
 
-                    <audio controls preload="metadata">
-
-                        <source
-                            src="./Bandit_preview.mp3"
-                            type="audio/mpeg"
-                        >
-
-                        Your browser does not support audio.
-
-                    </audio>
-
-                </div>
-
-
-                <!-- LICENSES -->
-
-                <div class="license-options">
-
-
-                    <!-- MP3 -->
-
-                    <div class="license">
-
-                        <h4>
-                            MP3 LICENSE
-                        </h4>
-
-                        <p>
-                            MP3 untagged
-                        </p>
-
-                        <strong>
-                            40 000 FCFA
-                        </strong>
-
-                        <button
-                            class="buy-button"
-                            data-beat="BANDIT"
-                            data-license="MP3 LICENSE"
-                            data-price="40000"
-                        >
-                            BUY
-                        </button>
+                        <audio controls preload="metadata">
+                            <source src="./bandit_preview.mp3" type="audio/mpeg">
+                            Your browser does not support audio.
+                        </audio>
 
                     </div>
 
+                    <div class="production-links">
 
-                    <!-- WAV -->
-
-                    <div class="license">
-
-                        <h4>
-                            WAV LICENSE
-                        </h4>
-
-                        <p>
-                            WAV + MP3 untagged
-                        </p>
-
-                        <strong>
-                            80 000 FCFA
-                        </strong>
-
-                        <button
-                            class="buy-button"
-                            data-beat="BANDIT"
-                            data-license="WAV LICENSE"
-                            data-price="80000"
-                        >
-                            BUY
-                        </button>
+                        <a href="#contact">COLLABORATE</a>
 
                     </div>
-
-
-                    <!-- EXCLUSIVE -->
-
-                    <div class="license">
-
-                        <h4>
-                            EXCLUSIVE
-                        </h4>
-
-                        <p>
-                            Beat exclusif
-                        </p>
-
-                        <strong>
-                            180 000 FCFA
-                        </strong>
-
-                        <button
-                            class="buy-button"
-                            data-beat="BANDIT"
-                            data-license="EXCLUSIVE"
-                            data-price="180000"
-                        >
-                            BUY
-                        </button>
-
-                    </div>
-
 
                 </div>
 
             </article>
 
 
-            <!-- FUTURE BEATS -->
-
-            <article class="beat-card coming-soon">
-
-                <span>
-                    COMING SOON
-                </span>
-
-                <h3>
-                    NEW BEAT
-                </h3>
-
-                <p>
-                    More productions coming soon.
-                </p>
-
-            </article>
-
+            <p class="catalogue-note">
+                MORE PRODUCTIONS COMING SOON.
+            </p>
 
         </section>
 
 
-        <!-- ================= CART ================= -->
+        <!-- RELEASES -->
 
-        <section id="cart">
+        <section id="releases" class="section releases-section">
 
-            <div class="section-title">
+            <div class="section-heading">
+
+                <p class="eyebrow">MUSIC OUT NOW</p>
+
+                <h2>RELEASES.</h2>
 
                 <p>
-                    YOUR SELECTION
-                </p>
-
-                <h2>
-                    SHOPPING CART
-                </h2>
-
-            </div>
-
-
-            <div id="cart-items">
-
-                <p class="empty-cart">
-                    Your cart is empty.
+                    Official releases and collaborations.
                 </p>
 
             </div>
 
+            <div class="release-placeholder">
 
-            <div class="cart-summary">
+                <h3>MORE MUSIC.</h3>
 
-                <div>
+                <p>
+                    Discover my production work on streaming platforms.
+                </p>
 
-                    <span>
-                        TOTAL
-                    </span>
-
-                    <strong>
-                        <span id="cart-total">
-                            0
-                        </span>
-                        FCFA
-                    </strong>
-
-                </div>
-
-
-                <button
-                    id="checkout-button"
-                    class="checkout-button"
-                    disabled
-                >
-                    CHECKOUT
-                </button>
+                <a href="#connect" class="text-link">
+                    EXPLORE PLATFORMS →
+                </a>
 
             </div>
-
 
         </section>
 
 
-        <!-- ================= CHECKOUT ================= -->
+        <!-- ABOUT -->
 
-        <section id="checkout">
+        <section id="about" class="section about-section">
 
-            <div class="section-title">
+            <p class="eyebrow">BEHIND THE SOUND</p>
 
-                <p>
-                    ORDER
-                </p>
-
-                <h2>
-                    CUSTOMER INFORMATION
-                </h2>
-
-            </div>
-
-
-            <form id="checkout-form">
-
-
-                <div class="form-group">
-
-                    <label for="customer-name">
-                        Nom / Nom d'artiste
-                    </label>
-
-                    <input
-                        type="text"
-                        id="customer-name"
-                        required
-                    >
-
-                </div>
-
-
-                <div class="form-group">
-
-                    <label for="customer-email">
-                        Email
-                    </label>
-
-                    <input
-                        type="email"
-                        id="customer-email"
-                        required
-                    >
-
-                </div>
-
-
-                <div class="form-group">
-
-                    <label for="customer-phone">
-                        Téléphone
-                    </label>
-
-                    <input
-                        type="tel"
-                        id="customer-phone"
-                        placeholder="+225 ..."
-                    >
-
-                </div>
-
-
-                <button
-                    type="submit"
-                    class="main-button"
-                >
-                    PLACE ORDER
-                </button>
-
-
-            </form>
-
-
-            <div
-                id="order-message"
-                class="order-message"
-            ></div>
-
-
-        </section>
-
-
-        <!-- ================= ABOUT ================= -->
-
-        <section id="about">
-
-            <div class="section-title">
-
-                <p>
-                    THE PRODUCER
-                </p>
-
-                <h2>
-                    ABOUT THUG MANE
-                </h2>
-
-            </div>
-
+            <h2>
+                MORE THAN<br>
+                JUST BEATS.
+            </h2>
 
             <p class="about-text">
 
-                Thug Mane is an ivorian music producer creating
-                Trap, Drill, Afro-inspired and versatile
-                urban sounds.
+                Thug Mane is an independent music producer
+                and beatmaker based in Abidjan, Côte d'Ivoire.
 
-                <br><br>
+                Working across Trap, Drill, Afrobeat and
+                different urban sounds, his approach is
+                built around creativity, experimentation
+                and musical identity.
 
-                The goal is simple:
-                give artists quality productions
-                ready to bring their ideas to life.
+                Every production tells a story.
 
             </p>
 
         </section>
 
+
+        <!-- CONNECT -->
+
+        <section id="connect" class="section connect-section">
+
+            <p class="eyebrow">FOLLOW THE JOURNEY</p>
+
+            <h2>CONNECT.</h2>
+
+            <div class="social-links">
+
+                <span>YouTube</span>
+                <span>Spotify</span>
+                <span>Instagram</span>
+                <span>TikTok</span>
+                <span>BeatStars</span>
+
+            </div>
+
+            <p class="social-note">
+                Official platform links coming soon.
+            </p>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section id="contact" class="section contact-section">
+
+            <p class="eyebrow">LET'S CREATE SOMETHING</p>
+
+            <h2>
+                HAVE A PROJECT<br>
+                IN MIND?
+            </h2>
+
+            <p>
+                For collaborations, productions and
+                professional inquiries.
+            </p>
+
+            <div class="contact-links">
+
+                <span>EMAIL — ADDRESS TO BE ADDED</span>
+
+            </div>
+
+        </section>
 
     </main>
 
 
-    <!-- ================= FOOTER ================= -->
+    <!-- FOOTER -->
 
     <footer>
 
+        <a href="#home" class="footer-logo">THUG MANE.</a>
+
         <p>
-            © 2026 THUG MANE. All rights reserved.
+            MUSIC PRODUCER · BEATMAKER
         </p>
 
         <p>
-            Beat Store
+            © 2026 THUG MANE. ALL RIGHTS RESERVED.
         </p>
 
     </footer>
 
-
-    <script src="script.js"></script>
-
 </body>
-
 </html>
