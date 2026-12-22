@@ -648,3 +648,49 @@ footer p {
     }
 
 }
+
+/* SOCIAL MEDIA ICONS */
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.social-links a img {
+    width: 19px;
+    height: 19px;
+    object-fit: contain;
+}
+
+.social-links a:hover {
+    background: #e6007e;
+    border-color: #e6007e;
+    transform: translateY(-4px);
+}
+
+.social-links a:hover img {
+    filter: brightness(0) invert(1);
+}
+
+@media (max-width: 600px) {
+    .social-links {
+        gap: 12px;
+    }
+
+    .social-links a {
+        width: 38px;
+        height: 38px;
+    }
+}
