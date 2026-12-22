@@ -591,3 +591,60 @@ footer p {
     }
 }
 
+
+/* =====================================
+   THUG MANE — BRAND IDENTITY
+===================================== */
+
+/* HEADER LOGO */
+
+.header .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+}
+
+.header .logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+/* HERO WATERMARK */
+
+.hero::before {
+    background-image: url("./assets/logo-monochrome.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 65%;
+    opacity: 0.16;
+}
+
+/* FOOTER LOGO */
+
+.footer-logo {
+    display: inline-flex;
+    align-items: center;
+}
+
+.footer-logo img {
+    width: 150px;
+    max-height: 85px;
+    object-fit: contain;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .header .logo img {
+        width: 34px;
+        height: 34px;
+    }
+
+    .footer-logo img {
+        width: 125px;
+    }
+
+}
