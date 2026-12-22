@@ -551,3 +551,43 @@ footer p {
         padding: 30px 6%;
     }
 }
+
+/* LANGUAGE SELECTOR */
+
+.language-switch {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 25px;
+    font-size: 11px;
+    color: #666;
+}
+
+.lang-btn {
+    border: none;
+    background: transparent;
+    color: #888;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 5px;
+    transition: color 0.3s ease;
+}
+
+.lang-btn:hover,
+.lang-btn.active {
+    color: #c62828;
+}
+
+@media (max-width: 900px) {
+    .language-switch {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .language-switch {
+        margin-top: 2px;
+    }
+}
+
