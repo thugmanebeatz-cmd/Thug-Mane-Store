@@ -717,3 +717,16 @@ footer p {
     transform: scale(1.04);
 }
 
+/* SPOTIFY BUTTON */
+
+.production-links .spotify-button {
+    background: #1DB954;
+    color: #000;
+    border: 1px solid #1DB954;
+}
+
+.production-links .spotify-button:hover {
+    background: transparent;
+    color: #1DB954;
+}
+
