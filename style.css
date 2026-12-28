@@ -823,3 +823,31 @@ footer p {
     }
 }
 
+/* BOUTON VOIR PLUS */
+
+.extra-production {
+    display: none;
+}
+
+.productions-grid.show-all .extra-production {
+    display: flex;
+}
+
+.toggle-productions {
+    display: block;
+    margin: 40px auto 0;
+    padding: 13px 32px;
+    background: transparent;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+}
+
+.toggle-productions:hover {
+    background: #e6007e;
+    border-color: #e6007e;
+}
+
