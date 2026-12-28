@@ -761,8 +761,8 @@ footer p {
 }
 
 .production-card:hover {
-    transform: translateY(-5px);
-    border-color: rgba(230, 0, 126, 0.65);
+    transform: translateY(-4px);
+    border-color: rgba(198, 40, 40, 0.55);
 }
 
 .production-artwork {
@@ -845,16 +845,19 @@ footer p {
     margin: 40px auto 0;
     padding: 13px 32px;
     background: transparent;
-    color: #fff;
-    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #f2f0ec;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 4px;
     cursor: pointer;
-    font-size: 12px;
+    font-size: 11px;
+    font-weight: 700;
     letter-spacing: 2px;
     transition: all 0.3s ease;
 }
 
 .toggle-productions:hover {
-    background: #e6007e;
-    border-color: #e6007e;
+    background: rgba(198, 40, 40, 0.12);
+    color: #fff;
+    border-color: #C62828;
 }
 
