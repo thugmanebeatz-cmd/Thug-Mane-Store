@@ -848,9 +848,9 @@ footer p {
 }
 
 .toggle-productions {
-display: block;
-margin: 40px auto 0;
-width: fit-content;
+    display: block;
+    margin: 40px auto 0;
+    width: fit-content;
     padding: 13px 32px;
     background: transparent;
     color: #f2f0ec;
