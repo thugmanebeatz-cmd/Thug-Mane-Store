@@ -915,6 +915,7 @@ footer p {
 }
 
 
+
 .audio-progress {
     position: relative;
     width: 100%;
@@ -922,23 +923,19 @@ footer p {
     background: #444;
     border-radius: 10px;
     cursor: pointer;
-    padding: 10px 0;
-    background-clip: content-box;
+    margin: 10px 0;
+    touch-action: none;
 }
 
 .audio-progress-filled {
     position: absolute;
-    top: 10px;
+    top: 0;
     left: 0;
     width: 0;
-    height: 5px;
+    height: 100%;
     background: #C62828;
     border-radius: 10px;
     pointer-events: none;
-}
-
-.audio-progress:hover .audio-progress-filled {
-    background: #e04444;
 }
 
 .audio-progress::after {
@@ -960,6 +957,8 @@ footer p {
 .audio-progress:hover::after,
 .audio-progress:active::after {
     opacity: 1;
+}
+
 }
 
 .audio-progress {
