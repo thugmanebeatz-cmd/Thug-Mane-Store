@@ -868,3 +868,74 @@ footer p {
     border-color: #C62828;
 }
 
+/* CUSTOM AUDIO PLAYER */
+
+.custom-audio-player {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    padding: 12px 14px;
+    background: #151515;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 6px;
+}
+
+.custom-audio-player audio {
+    display: none;
+}
+
+.play-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    background: #C62828;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.play-btn:hover {
+    background: #a51f1f;
+    transform: scale(1.05);
+}
+
+.play-icon {
+    font-size: 13px;
+}
+
+.audio-progress-container {
+    flex: 1;
+    min-width: 0;
+}
+
+.audio-progress {
+    width: 100%;
+    height: 4px;
+    background: #444;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.audio-progress-filled {
+    width: 0;
+    height: 100%;
+    background: #C62828;
+    border-radius: 10px;
+}
+
+.audio-time {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 7px;
+    color: #858585;
+    font-size: 10px;
+    font-variant-numeric: tabular-nums;
+}
+
