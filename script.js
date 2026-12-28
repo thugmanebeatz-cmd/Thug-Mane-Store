@@ -128,13 +128,15 @@ audio.addEventListener("play", function () {
         });
 
         audio.addEventListener("timeupdate", function () {
-            currentTime.textContent = formatTime(audio.currentTime);
+    currentTime.textContent = formatTime(audio.currentTime);
 
-            if (audio.duration) {
-                const percentage = (audio.currentTime / audio.duration) * 100;
-                progressFilled.style.width = percentage + "%";
-            }
-        });
+    if (audio.duration) {
+        const percentage = (audio.currentTime / audio.duration) * 100;
+
+        progressFilled.style.width = percentage + "%";
+        progress.style.setProperty("--progress-position", percentage + "%");
+    }
+});
 
         progress.addEventListener("click", function (event) {
             if (!audio.duration) return;
