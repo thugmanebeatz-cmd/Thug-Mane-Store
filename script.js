@@ -138,17 +138,33 @@ audio.addEventListener("play", function () {
     }
 });
 
-        progress.addEventListener("click", function (event) {
-            if (!audio.duration) return;
+  function seekAudio(event) {
+    if (!audio.duration) return;
 
-            const rect = progress.getBoundingClientRect();
-            const position = (event.clientX - rect.left) / rect.width;
+    const rect = progress.getBoundingClientRect();
+    const position = (event.clientX - rect.left) / rect.width;
 
-            audio.currentTime = Math.max(
-                0,
-                Math.min(position, 1)
-            ) * audio.duration;
-        });
+    const percentage = Math.max(0, Math.min(position, 1));
+
+    audio.currentTime = percentage * audio.duration;
+
+    progressFilled.style.width = (percentage * 100) + "%";
+    progress.style.setProperty(
+        "--progress-position",
+        (percentage * 100) + "%"
+    );
+}
+
+progress.addEventListener("pointerdown", function (event) {
+    progress.setPointerCapture(event.pointerId);
+    seekAudio(event);
+});
+
+progress.addEventListener("pointermove", function (event) {
+    if (event.buttons === 1 || event.pointerType === "touch") {
+        seekAudio(event);
+    }
+});
 
         audio.addEventListener("ended", function () {
             progressFilled.style.width = "0%";
