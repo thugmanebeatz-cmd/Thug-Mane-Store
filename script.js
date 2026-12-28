@@ -103,10 +103,20 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         });
 
-        audio.addEventListener("play", function () {
-            playIcon.textContent = "Ⅱ";
-            playButton.setAttribute("aria-label", "Pause");
-        });
+   
+audio.addEventListener("play", function () {
+
+    audioPlayers.forEach(function (otherPlayer) {
+        const otherAudio = otherPlayer.querySelector("audio");
+
+        if (otherAudio !== audio) {
+            otherAudio.pause();
+        }
+    });
+
+    playIcon.textContent = "Ⅱ";
+    playButton.setAttribute("aria-label", "Pause");
+});
 
         audio.addEventListener("pause", function () {
             playIcon.textContent = "▶";
