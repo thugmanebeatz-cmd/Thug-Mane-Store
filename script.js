@@ -71,3 +71,78 @@ document.addEventListener("DOMContentLoaded", function () {
     changeLanguage(savedLanguage || "fr");
 
 });
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const audioPlayers = document.querySelectorAll(".custom-audio-player");
+
+    audioPlayers.forEach(function (player) {
+
+        const audio = player.querySelector("audio");
+        const playButton = player.querySelector(".play-btn");
+        const playIcon = player.querySelector(".play-icon");
+        const progress = player.querySelector(".audio-progress");
+        const progressFilled = player.querySelector(".audio-progress-filled");
+        const currentTime = player.querySelector(".current-time");
+        const duration = player.querySelector(".duration");
+
+        function formatTime(seconds) {
+            if (!Number.isFinite(seconds)) return "0:00";
+
+            const minutes = Math.floor(seconds / 60);
+            const remainingSeconds = Math.floor(seconds % 60);
+
+            return minutes + ":" + String(remainingSeconds).padStart(2, "0");
+        }
+
+        playButton.addEventListener("click", function () {
+            if (audio.paused) {
+                audio.play();
+            } else {
+                audio.pause();
+            }
+        });
+
+        audio.addEventListener("play", function () {
+            playIcon.textContent = "Ⅱ";
+            playButton.setAttribute("aria-label", "Pause");
+        });
+
+        audio.addEventListener("pause", function () {
+            playIcon.textContent = "▶";
+            playButton.setAttribute("aria-label", "Lire");
+        });
+
+        audio.addEventListener("loadedmetadata", function () {
+            duration.textContent = formatTime(audio.duration);
+        });
+
+        audio.addEventListener("timeupdate", function () {
+            currentTime.textContent = formatTime(audio.currentTime);
+
+            if (audio.duration) {
+                const percentage = (audio.currentTime / audio.duration) * 100;
+                progressFilled.style.width = percentage + "%";
+            }
+        });
+
+        progress.addEventListener("click", function (event) {
+            if (!audio.duration) return;
+
+            const rect = progress.getBoundingClientRect();
+            const position = (event.clientX - rect.left) / rect.width;
+
+            audio.currentTime = Math.max(
+                0,
+                Math.min(position, 1)
+            ) * audio.duration;
+        });
+
+        audio.addEventListener("ended", function () {
+            progressFilled.style.width = "0%";
+            currentTime.textContent = "0:00";
+        });
+
+    });
+
+});
