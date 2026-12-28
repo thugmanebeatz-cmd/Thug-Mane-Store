@@ -18,6 +18,26 @@ document.addEventListener("DOMContentLoaded", function () {
 
         translatableElements.forEach(function (element) {
             element.innerHTML = element.getAttribute("data-" + language);
+            
+    const toggleButton = document.getElementById("toggle-productions");
+    const productionsGrid = document.querySelector(".productions-grid");
+
+    if (toggleButton && productionsGrid) {
+        toggleButton.addEventListener("click", function () {
+            const isExpanded = productionsGrid.classList.toggle("show-all");
+
+            const language = document.documentElement.lang;
+
+            if (isExpanded) {
+                toggleButton.textContent =
+                    language === "en" ? "VIEW LESS" : "VOIR MOINS";
+            } else {
+                toggleButton.textContent =
+                    language === "en" ? "VIEW MORE" : "VOIR PLUS";
+            }
+        });
+    }
+
         });
 
         // Update active language button
