@@ -675,9 +675,9 @@ footer p {
 }
 
 .social-links a:hover {
-    background: #e6007e;
-    border-color: #e6007e;
-    transform: translateY(-4px);
+    background: rgba(198, 40, 40, 0.12);
+    border-color: #C62828;
+    transform: translateY(-3px);
 }
 
 .social-links a:hover img {
