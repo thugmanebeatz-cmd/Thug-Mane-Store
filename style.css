@@ -614,7 +614,7 @@ footer p {
 /* HERO WATERMARK */
 
 .hero::before {
-    background-image: url("./assets/logo-monochrome.png");
+    background-image: url("./assets/logos/logo-monochrome.png");
     background-repeat: no-repeat;
     background-position: center;
     background-size: 65%;
