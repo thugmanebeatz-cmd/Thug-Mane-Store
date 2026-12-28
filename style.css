@@ -398,6 +398,13 @@ a {
     border-bottom: 1px solid var(--accent);
     padding-bottom: 8px;
 }
+.contact-links a {
+    transition: color 0.3s ease;
+}
+
+.contact-links a:hover {
+    color: #C62828;
+}
 
 /* FOOTER */
 footer {
